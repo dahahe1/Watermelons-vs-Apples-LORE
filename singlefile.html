@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fruit Wars Archive</title>
+  <meta name="description" content="Letters, field reports, maps and camp records from the war between the apples and the watermelons. Some folders are still locked.">
+  <meta name="theme-color" content="#034da6">
+  <link rel="canonical" href="https://fruitwars.c0rbin.fun/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Fruit Wars Archive">
+  <meta property="og:title" content="Fruit Wars Archive">
+  <meta property="og:description" content="Letters, field reports, maps and camp records from the war between the apples and the watermelons. Some folders are still locked.">
+  <meta property="og:url" content="https://fruitwars.c0rbin.fun/">
+  <meta property="og:image" content="https://fruitwars.c0rbin.fun/assets/img/preview.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/webp" href="https://cdn.jsdelivr.net/gh/dahahe1/Watermelons-vs-Apples-LORE@main/assets/icons/folder-docs.webp">
+  <link rel="preload" href="https://cdn.jsdelivr.net/gh/dahahe1/Watermelons-vs-Apples-LORE@main/assets/img/wallpaper.webp" as="image">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/dahahe1/Watermelons-vs-Apples-LORE@main/css/site.css">
+</head>
+<body>
+  <div id="boot" aria-hidden="true">
+    <pre class="post" id="post"></pre>
+  </div>
+
+  <div id="logon" hidden>
+    <div class="logon-pane">
+      <button class="u logon-user" id="logon-user" aria-label="Log on as Nell Watermelon">
+        <span class="logon-frame"><span class="frame-pic" id="logon-pic"></span></span>
+        <span class="logon-name">Nell Watermelon</span>
+        <span class="logon-role">Records Clerk</span>
+      </button>
+      <div class="logon-busy" aria-live="polite">
+        <img src="https://cdn.jsdelivr.net/gh/dahahe1/Watermelons-vs-Apples-LORE@main/assets/img/busy.webp" width="32" height="32" alt="">
+        <span id="logon-status">Welcome</span>
+      </div>
+    </div>
+    <div class="logon-brand">
+      <span class="logon-brand-icon"></span>
+      <span>Fruit Wars Archive <small>Rindhaven Office of Records</small></span>
+    </div>
+    <button class="u logon-off" id="logon-off" title="Shut down" aria-label="Shut down"><img src="https://cdn.jsdelivr.net/gh/dahahe1/Watermelons-vs-Apples-LORE@main/assets/icons/shutdown.webp" width="58" height="28" alt=""></button>
+  </div>
+
+  <main id="desktop" aria-label="Desktop">
+    <ul id="desktop-icons" aria-label="Desktop icons"></ul>
+    <div id="windows"></div>
+    <div id="balloon-layer"></div>
+  </main>
+
+  <nav id="taskbar" aria-label="Taskbar">
+    <button id="start-btn" class="u" aria-label="Start" title="Start"></button>
+    <div id="task-items"></div>
+    <div id="tray">
+      <button id="tray-flag" class="u tray-icon" title="Archive status" aria-label="Archive status"></button>
+      <button id="tray-net" class="u tray-icon" title="Rind Guard Signals: Connected" aria-label="Network"></button>
+      <button id="tray-vol" class="u tray-icon" title="Speakers" aria-label="Mute or unmute sounds"></button>
+      <div id="clock" title="">
+        <span id="clock-time"></span>
+        <span id="clock-date"></span>
+      </div>
+      <button id="show-desktop" class="u" title="Show desktop" aria-label="Show desktop"></button>
+    </div>
+  </nav>
+
+  <div id="start-menu" hidden>
+    <div class="sm-left">
+      <ul class="sm-pinned" id="sm-pinned"></ul>
+      <div class="sm-search">
+        <div class="searchbox">
+          <input type="search" id="sm-search" placeholder="Search programs and files" aria-label="Search the archive">
+          <button aria-label="search"></button>
+        </div>
+      </div>
+    </div>
+    <div class="sm-right">
+      <div class="sm-avatar" id="sm-avatar" aria-hidden="true"></div>
+      <ul class="sm-links" id="sm-links"></ul>
+      <div class="sm-power">
+        <button class="u sm-shutdown" id="sm-shutdown">Shut down</button><button class="u sm-shutdown-arrow" tabindex="-1" aria-hidden="true"></button>
+      </div>
+    </div>
+  </div>
+
+  <div id="shutdown-screen" hidden>
+    <p>It is now safe to close the archive.</p>
+    <small>Click anywhere to start it again.</small>
+  </div>
+
+  <script>window.ArchiveRoot = 'https://cdn.jsdelivr.net/gh/dahahe1/Watermelons-vs-Apples-LORE@main/';</script>
+  <script src="https://cdn.jsdelivr.net/gh/dahahe1/Watermelons-vs-Apples-LORE@main/js/icons.js"></script>
+  <script src="https://cdn.jsdelivr.net/gh/dahahe1/Watermelons-vs-Apples-LORE@main/js/sound.js"></script>
+  <script src="https://cdn.jsdelivr.net/gh/dahahe1/Watermelons-vs-Apples-LORE@main/js/data.js"></script>
+  <script src="https://cdn.jsdelivr.net/gh/dahahe1/Watermelons-vs-Apples-LORE@main/js/local.js"></script>
+  <script src="https://cdn.jsdelivr.net/gh/dahahe1/Watermelons-vs-Apples-LORE@main/js/archive.js"></script>
+  <script src="https://cdn.jsdelivr.net/gh/dahahe1/Watermelons-vs-Apples-LORE@main/js/worldmap.js"></script>
+  <script src="https://cdn.jsdelivr.net/gh/dahahe1/Watermelons-vs-Apples-LORE@main/js/wm.js"></script>
+  <script src="https://cdn.jsdelivr.net/gh/dahahe1/Watermelons-vs-Apples-LORE@main/js/apps.js"></script>
+  <script src="https://cdn.jsdelivr.net/gh/dahahe1/Watermelons-vs-Apples-LORE@main/js/main.js"></script>
+</body>
+</html>
